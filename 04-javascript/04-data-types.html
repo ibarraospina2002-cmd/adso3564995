@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>04-variables</title>
+    <link rel="stylesheet" href="../src/css/style.css">
+</head>
+
+<body class="js">
+    <nav class="goback">
+        <a href="index.html">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="#fff" viewBox="0 0 256 256"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216Zm48-88a8,8,0,0,1-8,8H107.31l18.35,18.34a8,8,0,0,1-11.32,11.32l-32-32a8,8,0,0,1,0-11.32l32-32a8,8,0,0,1,11.32,11.32L107.31,120H168A8,8,0,0,1,176,128Z"></path></svg>
+            </a>
+    </nav>
+    <main>
+        <header class="mmenu internal">
+         <h1>04-variables</h1>
+           <img src="imgs/logo-js.png">
+         <h3>Almacena y gestiona datos usando variables.</h3>
+        </header>
+        <section>
+            <h3 class="subtitle">Type String:    <small class="type-string"></small></h3>
+            <h3 class="subtitle">Type Number:    <small class="type-number"></small></h3>
+            <h3 class="subtitle">Type Boolean:   <small class="type-boolean"></small></h3>
+            <h3 class="subtitle">Type Null:      <small class="type-null"></small></h3>
+            <h3 class="subtitle">Type Undefined: <small class="type-undefined"></small></h3>
+            <h3 class="subtitle">Type Array:     <small class="type-array"></small></h3>
+            <h3 class="subtitle">Type Object:    <small class="type-object"></small></h3>
+            <h3 class="subtitle">Type Date:    <small class="type-date"></small></h3>
+        </section>
+    </main>
+    <script>
+        // Type String
+        const tString = document.querySelector('.type-string');
+        const string = 'JS is Awesome!';
+        tString.innerHTML = `<br> ${string} => length: ${string.length} chars.`;
+
+         // Type Number
+        const tSnumber = document.querySelector('.type-number');
+        const n1 = 4;
+        const n2 = 19;
+        tSnumber.innerHTML = `<br> ${n1} + ${n2} -> equals: ${n1+parseInt(n2)}.`;
+
+         // Type Boolean
+        const tBoolean = document.querySelector('.type-boolean');
+        const result = (5!=8);
+        tBoolean.innerHTML = `<br> (5!=8) -> ${result} .`;
+
+         // Type Null
+        const tNull = document.querySelector('.type-null');
+        const isActive = null;
+        tNull.innerHTML = `<br> isActive -> ${isActive} .`;
+
+         // Type Undefined
+        const tUndefined = document.querySelector('.type-undefined');
+        const isCreated = undefined;
+        tUndefined.innerHTML = `<br> isCreated -> ${isCreated} .`;
+
+         // Type Array
+        const tArray = document.querySelector('.type-array');
+        const landscapes = ['🏞️', '🌅', '🌆', '🌃'];
+        tArray.innerHTML = `<br> Lanscapes -> ${landscapes} .`;
+
+        // Type Object
+        const tAObject = document.querySelector('.type-object');
+        const character = {
+            name: 'Kiojuro Rengoku',
+            breath: '🔥',
+            age: 22,
+            isHashira: true
+        }
+        tAObject.innerHTML = `<br> ${character.name} -> ${character.breath}.`;
+
+        // Type Date
+        const tDate = document.querySelector('.type-date');
+        const today = new Date;
+        tDate.innerHTML = `<br> Number Day -> ${today.getDate()} .`;
+    </script>
+</body>
+
+</html>

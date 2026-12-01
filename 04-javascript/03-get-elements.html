@@ -58,6 +58,8 @@
             <figure class="animal first">🦊</figure>
             <figure class="animal">🐼</figure>
             <figure class="animal">🐷</figure>
+            <figure class="animal">🐰</figure>
+            <figure class="animal">🐺</figure>
         </section>
     </main>
     <script>
@@ -77,6 +79,35 @@
 
         h4s[1].innerHTML += `<br> The first fruit is: ${fruits[0].textContent}`;
         h4s[1].innerHTML += `<br> The last fruit is: ${fruits[fruits.length-1].textContent}`;
+
+        //03 Get Elements By Class Name
+        const paragraphs = document.getElementsByClassName('paragraph');
+        paragraphs[0].style.backgroundColor = '#f0db4f99';
+        paragraphs[1].style.backgroundColor = '#f0db4f66';
+        paragraphs[2].style.backgroundColor = '#f0db4f33';
+
+        //04 QuerySelector | QuerySelectorALL
+        const first = document.querySelector('.first');
+        const figures = document.querySelectorAll('.animal');
+
+        first.style.backgroundColor = '#fff9';
+
+        //Long long way
+        figures[0].style.borderRadius = '50%';
+        figures[1].style.borderRadius = '50%';
+        figures[2].style.borderRadius = '50%';
+        figures[3].style.borderRadius = '50%';
+        figures[4].style.borderRadius = '50%';
+
+        // Short way
+        for(i=0;i<=figure.length;i++) {
+            figures[i].style.borderRadius = '50%';
+        }
+
+        figure.forEach(Element => {
+            element.style.borderRadius = '50%';
+        });
+
     </script>
 </body>
 
